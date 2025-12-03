@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day - 6 JS Task </title>
+</head>
+<body>
+    <script>
+    //Task - 1 Create an array of 5 student names
+      let students=["bhuvi","yuva","Ruthvhik","Deeki","Prasath"];
+      document.write("<br>"+"Task - 1 : Five Students name in an array :  "+students);
+
+    //Task - 2 Add a new student name to the array using push().  
+
+            let studentname=["bhuvi","yuva","Ruthvhik","Deeki","Prasath"];
+             studentname.push("Santhiya");
+            document.write("<br><br>"+"Task - 2 : Push Method(Insert the name) :  "+studentname);
+
+    //Task - 3 Remove the last student using pop().
+
+    let studentname1=["bhuvi","yuva","Ruthvhik","Deeki","Prasath"];
+        studentname1.pop();
+       document.write("<br><br>"+"Task - 3 : Pop Method(Remove the last name) :  "+studentname1);
+
+  //Task - 4 Use map() to convert all names to uppercase.  
+
+            let girlname=["bhuvi","yuva","Ruthvhik","Deeki","Prasath"];
+            let uppercase=girlname.map(function(name)
+            {
+              return name.toUpperCase(); 
+            });
+            document.write("<br><br>"+"Task - 4 : Covert names to UpperCase :  "+uppercase);
+
+//Task-5 Use filter() to get students whose names start with "A".  
+
+             let kids=["Arthi","yuva","Anusha","Deeki","Aishu"];
+             let startswithA=kids.filter(function(name)
+             {
+               return name.startsWith("A");
+             });
+             document.write("<br><br>"+"Task - 5 : Names starts with A :  "+startswithA);
+
+//Task-6 Use forEach() to print each student name.  
+             
+              let studname=["bhuvi","yuva","Ruthvhik","Deeki","Prasath"]; 
+              document.write("<br><br>"+"Task - 6 Each Student name is :");
+               studname.forEach(function(name)
+               {
+                   document.write("<br>"+name);
+               });
+
+//Task - 7 Create an object for a book with properties (title, author, price).  
+             let book={title:"JavaScript",author:"Brendan Eich",Price:500};
+              document.write("<br><br>"+"Task - 7 : object for a book with properties (title, author, price):");  
+              document.write("<br>"+book.title); 
+              document.write("<br>"+book.author); 
+              document.write("<br>"+book.price); 
+ 
+//Task - 8 Use Object.keys() to get all book properties.  
+              let book1={title:"JavaScript",author:"Brendan Eich",Price:500};
+              document.write("<br><br>"+"Task - 8 : Use Object.keys() to get all book properties - ");
+              document.write("<br>"+Object.keys(book1));  
+
+//Task - 9 Use Object.values() to get all book values. 
+              let book2={title:"JavaScript",author:"Brendan Eich",Price:500};
+              document.write("<br><br>"+"Task - 9 : Use Object.values() to get all book values - ");
+              document.write("<br>"+Object.values(book2));   
+
+//Task - 10 Add a new property genre to the book object.  
+
+
+    let book3 = { title: "JavaScript", author: "Brendan Eich", Price: 500 };
+
+        // Adding new property using Object.assign()
+        Object.assign(book3, { genre: "Programming" });
+
+        document.write("<br><br>Task - 10 : Book object after adding new property -<br>");
+
+        document.write(JSON.stringify(book3));   // Display full object properly
+
+//Task - 11 Use delete to remove price from the book.
+        let book4 = { title: "JavaScript", author: "Brendan Eich", Price: 500 };
+  
+             delete book4.Price;
+        document.write("<br><br>Task - 11 : Delete to remove price from the book -<br>");     
+        document.write(JSON.stringify(book4));  // To print object properly
+
+//Task - 12 Merge a publisher object into the book object
+                let book5 = { title: "JavaScript", author: "Brendan Eich", price: 500 };
+                let publisher = { publisher: "Tech Books Ltd", edition: 2024 };
+
+                // Merge publisher into book
+                let mergedBook = Object.assign(book, publisher);
+
+ document.write("<br><br>Task - 12 :  Merge a publisher object into the book object -<br>"+JSON.stringify(mergedBook));
+
+//Task - 13 Convert the book object into an array of key-value pairs using  Object.entries().
+                let book10 = {
+            title: "JavaScript",
+            author: "Brendan Eich",
+            price: 500
+        };
+
+        // Convert object into array of key-value pairs
+        let entries = Object.entries(book);
+
+        document.write("<br>Book as key-value pairs:<br>");
+ document.write("<br><br>Task - 13 :  Convert the book object into an array of key-value pairs using  Object.entries(). -<br>"+JSON.stringify(mergedBook));
+        document.write(+JSON.stringify(entries));
+
+//Task - 14 Create an array of 10 numbers and print only the odd numbers using filter()
+               
+                let numbers = [10, 21, 33, 40, 55, 62, 77, 84, 95, 100];
+
+                let oddNumbers = numbers.filter(function(num) {
+                    return num % 2 !== 0;   // condition for odd numbers
+                });
+
+                document.write("<br><br>"+"Task - 14 Odd Numbers: " + oddNumbers);
+
+//Task - 15 Sort an array of student scores in descending order using sort() 
+                    let scores = [85, 92, 75, 60, 99, 88, 45, 73];
+
+                    let descendingScores = scores.sort(function(a, b) {
+                        return b - a;   // descending order
+                    });
+
+                    document.write("<br><br>"+"Task - 15 : Scores in Descending Order: " + descendingScores);
+
+    </script>
+</body>
+</html>
